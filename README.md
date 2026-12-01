@@ -15,6 +15,7 @@
 |domain.ntnu.cc|子網域申請與管理平台|[網站](https://domain.ntnu.cc/)|[GitHub](https://github.com/su-nz/domain.ntnu.cc)|
 |public-icon.tw|台灣公共圖標導覽與下載平台|[網站](https://public-icon.tw/)|[GitHub](https://github.com/su-nz/public-icon.tw)|
 |Tor relay @ NTNU|師大 Tor 節點|[觀測網站](https://metrics.torproject.org/rs.html#details/0B6827FEDC0FBB431B3617BBAA4C4B2372724D24)|[節點網頁](http://tor.csie.ntnu.edu.tw:9030/)|
+|whatyear.tw|欸！你幾年的？|[網站](https://whatyear.tw)|不公開|
 ---
 
 # Education
@@ -44,6 +45,7 @@
 - Hardware : Ethernet Cabling, Server Maintenance, Network Configuration
 
 # Accomplishments
+- 第21屆資安技能金盾獎 大專院校組 嶄露頭角獎
 - 臺師大第十六屆程式設計通識課程 專題特優獎
 - 第20屆資安技能金盾獎 大專院校組 嶄露頭角獎
 - 臺師大架設 Tor Relay 之採訪文章 [Tor Blog](https://blog.torproject.org/setting-up-tor-university-relay-taiwan/) [匿名網路社群](https://anoni.net/docs/blog/2025/12/ntnu-nz/)
@@ -57,11 +59,14 @@
 - 109 學年度新化高中品德優良楷模
   
 # Event Organization & Execution
+- 115 資訊月暨臺灣教育科技展 運算思維挑戰賽 工作人員 (2026/11)
+- 臺師大資工系系學會 資訊股員 (2026/09～2027/06)
 - HITCON 2025 餐飲組組長 (2026/08)
 - 臺師大資工系小畢典 製播組 (2026/05)
 - TWNOG 7 資訊設施組組員 (2026/05) 
 - 師大林口校區雲端節能機房參訪活動 總籌 (2026/05) [心得文章](https://www.facebook.com/share/p/1AugJaESE3/) [活動紀錄影片](https://youtu.be/ZOui3UqwLL4?si=gwQ9mv6K8yH3vFO9)
 - AsiaBSDCon 2026 Staff (2026/03)
+- 臺師大資工系系學會 資訊股員 (2025/09～2026/06)
 - Google Developer Groups on Canpus NTNU 行銷長(2025/09～2026/6)
 - 2025世界急救日「閃電CPR挑戰」後勤組組員(2025/09)
 - HITCON 2025 餐飲組組長 (2025/08)
@@ -163,10 +168,13 @@
 33. Stanley BFL CANADA Stage《Come From Away》
 34. Lindsay Family Stage at Granville Island《The Play That Goes Wrong Relax》
 35. 躍演《勸世三姊妹》
+36. 唱歌集《大家都怎麼做音樂劇？》
 
 # 爬山
 1. 無耳茶壺山 2026/09/02
 2. 麟趾山、玉山登山口 2026/10/13
+3. 台北大縱走第七段 2026/10/18
+4. 台北大縱走第五段 2026/11/22
 
 
 <h3 align="left">Connect with me:</h3>
